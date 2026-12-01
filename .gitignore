@@ -1,0 +1,34 @@
+# Segredos: a chave da API fica so na maquina (a API cria uma nova se faltar)
+.env
+
+# Dados: os completos ficam no computador do projeto. No repositorio vai so a amostra
+# para consulta e os resultados que os paineis usam (ver README)
+dados/*
+!dados/.gitkeep
+!dados/status_atualizacao.json
+!dados/amostra_pdv/
+!dados/analises/
+!dados/reposicao/
+!dados/modelagem/
+dados/modelagem/*
+!dados/modelagem/metricas.json
+!dados/modelagem/previsoes_validacao_teste.parquet
+!dados/modelagem/previsao_proxima_semana.csv
+!dados/modelagem/importancia_variaveis.csv
+!dados/exportacoes/
+dados/exportacoes/*
+!dados/exportacoes/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# temporarios do Office e de gravacao
+~$*
+*.tmp
+
+# preenchidos pelo dono no painel (dados da loja, nao do projeto)
+config/pedidos.csv
+config/estoque_atual.csv

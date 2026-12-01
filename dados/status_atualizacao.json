@@ -1,0 +1,48 @@
+{
+  "inicio": "2026-12-03T06:00:16",
+  "passos": [
+    {
+      "passo": "Exportar vendas do PDV",
+      "segundos": 55.3,
+      "ok": true
+    },
+    {
+      "passo": "Tratar os dados",
+      "segundos": 54.3,
+      "ok": true
+    },
+    {
+      "passo": "Análise exploratória",
+      "segundos": 7.0,
+      "ok": true
+    },
+    {
+      "passo": "Análise para modelagem",
+      "segundos": 6.0,
+      "ok": true
+    },
+    {
+      "passo": "Base semanal",
+      "segundos": 11.1,
+      "ok": true
+    },
+    {
+      "passo": "Treinar e avaliar o modelo",
+      "segundos": 169.5,
+      "ok": true
+    },
+    {
+      "passo": "Reposição e sugestão de compra",
+      "segundos": 55.1,
+      "ok": true
+    },
+    {
+      "passo": "Resumo do mercado para o dono",
+      "segundos": 5.3,
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "fim": "2026-12-03T06:06:20",
+  "segundos": 363.6
+}

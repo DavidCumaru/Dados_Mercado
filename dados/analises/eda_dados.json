@@ -1,0 +1,887 @@
+{
+  "por_dia_semana": [
+    {
+      "dia": "Segunda",
+      "receita_media": 3572.92
+    },
+    {
+      "dia": "Terça",
+      "receita_media": 3616.42
+    },
+    {
+      "dia": "Quarta",
+      "receita_media": 3853.48
+    },
+    {
+      "dia": "Quinta",
+      "receita_media": 4001.15
+    },
+    {
+      "dia": "Sexta",
+      "receita_media": 5125.33
+    },
+    {
+      "dia": "Sábado",
+      "receita_media": 6660.9
+    },
+    {
+      "dia": "Domingo",
+      "receita_media": 3085.39
+    }
+  ],
+  "efeito_pagamento": [
+    {
+      "distancia_dias": 0,
+      "receita_media": 5143.18
+    },
+    {
+      "distancia_dias": 1,
+      "receita_media": 4992.28
+    },
+    {
+      "distancia_dias": 2,
+      "receita_media": 4626.83
+    },
+    {
+      "distancia_dias": 3,
+      "receita_media": 4207.99
+    },
+    {
+      "distancia_dias": 4,
+      "receita_media": 4138.46
+    },
+    {
+      "distancia_dias": 5,
+      "receita_media": 3829.39
+    },
+    {
+      "distancia_dias": 6,
+      "receita_media": 3848.94
+    },
+    {
+      "distancia_dias": 7,
+      "receita_media": 3830.81
+    }
+  ],
+  "sazonalidade_mensal": [
+    {
+      "mes": "Jan",
+      "indice": 0.839
+    },
+    {
+      "mes": "Fev",
+      "indice": 0.955
+    },
+    {
+      "mes": "Mar",
+      "indice": 0.986
+    },
+    {
+      "mes": "Abr",
+      "indice": 0.925
+    },
+    {
+      "mes": "Mai",
+      "indice": 1.013
+    },
+    {
+      "mes": "Jun",
+      "indice": 0.975
+    },
+    {
+      "mes": "Jul",
+      "indice": 0.971
+    },
+    {
+      "mes": "Ago",
+      "indice": 1.022
+    },
+    {
+      "mes": "Set",
+      "indice": 1.007
+    },
+    {
+      "mes": "Out",
+      "indice": 0.957
+    },
+    {
+      "mes": "Nov",
+      "indice": 0.964
+    },
+    {
+      "mes": "Dez",
+      "indice": 1.387
+    }
+  ],
+  "evolucao_anual": [
+    {
+      "ano": 2011,
+      "receita_total": 837088.61,
+      "itens": 144107,
+      "parcial": false
+    },
+    {
+      "ano": 2012,
+      "receita_total": 894971.94,
+      "itens": 144182,
+      "parcial": false
+    },
+    {
+      "ano": 2013,
+      "receita_total": 944965.37,
+      "itens": 144474,
+      "parcial": false
+    },
+    {
+      "ano": 2014,
+      "receita_total": 1045749.58,
+      "itens": 148944,
+      "parcial": false
+    },
+    {
+      "ano": 2015,
+      "receita_total": 1089484.65,
+      "itens": 144044,
+      "parcial": false
+    },
+    {
+      "ano": 2016,
+      "receita_total": 1214838.62,
+      "itens": 144011,
+      "parcial": false
+    },
+    {
+      "ano": 2017,
+      "receita_total": 1275371.54,
+      "itens": 143464,
+      "parcial": false
+    },
+    {
+      "ano": 2018,
+      "receita_total": 1320801.31,
+      "itens": 142837,
+      "parcial": false
+    },
+    {
+      "ano": 2019,
+      "receita_total": 1317143.04,
+      "itens": 138478,
+      "parcial": false
+    },
+    {
+      "ano": 2020,
+      "receita_total": 1706720.67,
+      "itens": 158521,
+      "parcial": false
+    },
+    {
+      "ano": 2021,
+      "receita_total": 1775376.17,
+      "itens": 156657,
+      "parcial": false
+    },
+    {
+      "ano": 2022,
+      "receita_total": 1992488.52,
+      "itens": 159785,
+      "parcial": false
+    },
+    {
+      "ano": 2023,
+      "receita_total": 2089458.88,
+      "itens": 159944,
+      "parcial": false
+    },
+    {
+      "ano": 2024,
+      "receita_total": 2297599.39,
+      "itens": 167212,
+      "parcial": false
+    },
+    {
+      "ano": 2025,
+      "receita_total": 2433648.4,
+      "itens": 166566,
+      "parcial": false
+    },
+    {
+      "ano": 2026,
+      "receita_total": 2307145.37,
+      "itens": 152501,
+      "parcial": true
+    }
+  ],
+  "top_produtos_receita": [
+    {
+      "produto": "Picanha",
+      "receita": 906181.56
+    },
+    {
+      "produto": "Pão Francês",
+      "receita": 797965.58
+    },
+    {
+      "produto": "Arroz Tio João TP1 5kg",
+      "receita": 630715.55
+    },
+    {
+      "produto": "Alho",
+      "receita": 608472.99
+    },
+    {
+      "produto": "Carne Moida",
+      "receita": 331925.64
+    },
+    {
+      "produto": "Tomate (#1586)",
+      "receita": 271789.44
+    },
+    {
+      "produto": "Carvão Vegetal 3kg",
+      "receita": 256358.13
+    },
+    {
+      "produto": "Linguiça Toscana (#130)",
+      "receita": 246405.57
+    },
+    {
+      "produto": "Arroz Prato Fino Tipo 1 5kg",
+      "receita": 231722.37
+    },
+    {
+      "produto": "Feijão Camil Carioca 1kg",
+      "receita": 228545.1
+    }
+  ],
+  "top_produtos_quantidade": [
+    {
+      "produto": "Pão Francês",
+      "quantidade": 68062.9
+    },
+    {
+      "produto": "Leite Integral Uht Piracanjuba 1L",
+      "quantidade": 67124.0
+    },
+    {
+      "produto": "Cerveja Brahma Lata 350ml",
+      "quantidade": 48168.0
+    },
+    {
+      "produto": "Tomate (#1586)",
+      "quantidade": 35924.2
+    },
+    {
+      "produto": "Leite Desnatado Uht Parmalat 1L",
+      "quantidade": 35694.0
+    },
+    {
+      "produto": "Feijão Camil Carioca 1kg",
+      "quantidade": 34424.0
+    },
+    {
+      "produto": "Banana Prata",
+      "quantidade": 33611.7
+    },
+    {
+      "produto": "Leite Integral Uht Parmalat 1L",
+      "quantidade": 33531.0
+    },
+    {
+      "produto": "Cerveja Itaipava Ln 355ml",
+      "quantidade": 31775.0
+    },
+    {
+      "produto": "Cerveja Skol Long Neck 355ml",
+      "quantidade": 30148.0
+    }
+  ],
+  "ticket_medio_anual": [
+    {
+      "ano": 2011,
+      "ticket_medio": 1.0
+    },
+    {
+      "ano": 2012,
+      "ticket_medio": 1.07
+    },
+    {
+      "ano": 2013,
+      "ticket_medio": 1.13
+    },
+    {
+      "ano": 2014,
+      "ticket_medio": 1.25
+    },
+    {
+      "ano": 2015,
+      "ticket_medio": 1.3
+    },
+    {
+      "ano": 2016,
+      "ticket_medio": 1.45
+    },
+    {
+      "ano": 2017,
+      "ticket_medio": 1.53
+    },
+    {
+      "ano": 2018,
+      "ticket_medio": 1.58
+    },
+    {
+      "ano": 2019,
+      "ticket_medio": 1.58
+    },
+    {
+      "ano": 2020,
+      "ticket_medio": 2.04
+    },
+    {
+      "ano": 2021,
+      "ticket_medio": 2.12
+    },
+    {
+      "ano": 2022,
+      "ticket_medio": 2.38
+    },
+    {
+      "ano": 2023,
+      "ticket_medio": 2.5
+    },
+    {
+      "ano": 2024,
+      "ticket_medio": 2.75
+    },
+    {
+      "ano": 2025,
+      "ticket_medio": 2.91
+    },
+    {
+      "ano": 2026,
+      "ticket_medio": 2.76
+    }
+  ],
+  "mix_pagamento_anual": [
+    {
+      "ano": 2011,
+      "forma": "Cartão crédito",
+      "pct": 0.1415
+    },
+    {
+      "ano": 2011,
+      "forma": "Cartão débito",
+      "pct": 0.1746
+    },
+    {
+      "ano": 2011,
+      "forma": "Cheque",
+      "pct": 0.0536
+    },
+    {
+      "ano": 2011,
+      "forma": "Dinheiro",
+      "pct": 0.5358
+    },
+    {
+      "ano": 2011,
+      "forma": "Fiado",
+      "pct": 0.0607
+    },
+    {
+      "ano": 2011,
+      "forma": "Vale-alimentação",
+      "pct": 0.0337
+    },
+    {
+      "ano": 2012,
+      "forma": "Cartão crédito",
+      "pct": 0.1681
+    },
+    {
+      "ano": 2012,
+      "forma": "Cartão débito",
+      "pct": 0.1786
+    },
+    {
+      "ano": 2012,
+      "forma": "Cheque",
+      "pct": 0.0271
+    },
+    {
+      "ano": 2012,
+      "forma": "Dinheiro",
+      "pct": 0.5262
+    },
+    {
+      "ano": 2012,
+      "forma": "Fiado",
+      "pct": 0.0602
+    },
+    {
+      "ano": 2012,
+      "forma": "Vale-alimentação",
+      "pct": 0.0399
+    },
+    {
+      "ano": 2013,
+      "forma": "Cartão crédito",
+      "pct": 0.177
+    },
+    {
+      "ano": 2013,
+      "forma": "Cartão débito",
+      "pct": 0.19
+    },
+    {
+      "ano": 2013,
+      "forma": "Cheque",
+      "pct": 0.0156
+    },
+    {
+      "ano": 2013,
+      "forma": "Dinheiro",
+      "pct": 0.5153
+    },
+    {
+      "ano": 2013,
+      "forma": "Fiado",
+      "pct": 0.0588
+    },
+    {
+      "ano": 2013,
+      "forma": "Vale-alimentação",
+      "pct": 0.0432
+    },
+    {
+      "ano": 2014,
+      "forma": "Cartão crédito",
+      "pct": 0.2052
+    },
+    {
+      "ano": 2014,
+      "forma": "Cartão débito",
+      "pct": 0.2012
+    },
+    {
+      "ano": 2014,
+      "forma": "Cheque",
+      "pct": 0.0097
+    },
+    {
+      "ano": 2014,
+      "forma": "Dinheiro",
+      "pct": 0.4833
+    },
+    {
+      "ano": 2014,
+      "forma": "Fiado",
+      "pct": 0.0534
+    },
+    {
+      "ano": 2014,
+      "forma": "Vale-alimentação",
+      "pct": 0.0472
+    },
+    {
+      "ano": 2015,
+      "forma": "Cartão crédito",
+      "pct": 0.214
+    },
+    {
+      "ano": 2015,
+      "forma": "Cartão débito",
+      "pct": 0.2176
+    },
+    {
+      "ano": 2015,
+      "forma": "Cheque",
+      "pct": 0.0043
+    },
+    {
+      "ano": 2015,
+      "forma": "Dinheiro",
+      "pct": 0.4587
+    },
+    {
+      "ano": 2015,
+      "forma": "Fiado",
+      "pct": 0.0502
+    },
+    {
+      "ano": 2015,
+      "forma": "Vale-alimentação",
+      "pct": 0.0552
+    },
+    {
+      "ano": 2016,
+      "forma": "Cartão crédito",
+      "pct": 0.2419
+    },
+    {
+      "ano": 2016,
+      "forma": "Cartão débito",
+      "pct": 0.2334
+    },
+    {
+      "ano": 2016,
+      "forma": "Cheque",
+      "pct": 0.0008
+    },
+    {
+      "ano": 2016,
+      "forma": "Dinheiro",
+      "pct": 0.4139
+    },
+    {
+      "ano": 2016,
+      "forma": "Fiado",
+      "pct": 0.0507
+    },
+    {
+      "ano": 2016,
+      "forma": "Vale-alimentação",
+      "pct": 0.0593
+    },
+    {
+      "ano": 2017,
+      "forma": "Cartão crédito",
+      "pct": 0.2647
+    },
+    {
+      "ano": 2017,
+      "forma": "Cartão débito",
+      "pct": 0.2369
+    },
+    {
+      "ano": 2017,
+      "forma": "Dinheiro",
+      "pct": 0.3861
+    },
+    {
+      "ano": 2017,
+      "forma": "Fiado",
+      "pct": 0.0498
+    },
+    {
+      "ano": 2017,
+      "forma": "Vale-alimentação",
+      "pct": 0.0625
+    },
+    {
+      "ano": 2018,
+      "forma": "Cartão crédito",
+      "pct": 0.2883
+    },
+    {
+      "ano": 2018,
+      "forma": "Cartão débito",
+      "pct": 0.239
+    },
+    {
+      "ano": 2018,
+      "forma": "Dinheiro",
+      "pct": 0.3612
+    },
+    {
+      "ano": 2018,
+      "forma": "Fiado",
+      "pct": 0.0462
+    },
+    {
+      "ano": 2018,
+      "forma": "Vale-alimentação",
+      "pct": 0.0653
+    },
+    {
+      "ano": 2019,
+      "forma": "Cartão crédito",
+      "pct": 0.2827
+    },
+    {
+      "ano": 2019,
+      "forma": "Cartão débito",
+      "pct": 0.2676
+    },
+    {
+      "ano": 2019,
+      "forma": "Dinheiro",
+      "pct": 0.3376
+    },
+    {
+      "ano": 2019,
+      "forma": "Fiado",
+      "pct": 0.0451
+    },
+    {
+      "ano": 2019,
+      "forma": "Vale-alimentação",
+      "pct": 0.067
+    },
+    {
+      "ano": 2020,
+      "forma": "Cartão crédito",
+      "pct": 0.319
+    },
+    {
+      "ano": 2020,
+      "forma": "Cartão débito",
+      "pct": 0.2525
+    },
+    {
+      "ano": 2020,
+      "forma": "Dinheiro",
+      "pct": 0.3074
+    },
+    {
+      "ano": 2020,
+      "forma": "Fiado",
+      "pct": 0.0423
+    },
+    {
+      "ano": 2020,
+      "forma": "Pix",
+      "pct": 0.0053
+    },
+    {
+      "ano": 2020,
+      "forma": "Vale-alimentação",
+      "pct": 0.0734
+    },
+    {
+      "ano": 2021,
+      "forma": "Cartão crédito",
+      "pct": 0.3261
+    },
+    {
+      "ano": 2021,
+      "forma": "Cartão débito",
+      "pct": 0.2227
+    },
+    {
+      "ano": 2021,
+      "forma": "Dinheiro",
+      "pct": 0.2486
+    },
+    {
+      "ano": 2021,
+      "forma": "Fiado",
+      "pct": 0.0375
+    },
+    {
+      "ano": 2021,
+      "forma": "Pix",
+      "pct": 0.0892
+    },
+    {
+      "ano": 2021,
+      "forma": "Vale-alimentação",
+      "pct": 0.0759
+    },
+    {
+      "ano": 2022,
+      "forma": "Cartão crédito",
+      "pct": 0.32
+    },
+    {
+      "ano": 2022,
+      "forma": "Cartão débito",
+      "pct": 0.1639
+    },
+    {
+      "ano": 2022,
+      "forma": "Dinheiro",
+      "pct": 0.1713
+    },
+    {
+      "ano": 2022,
+      "forma": "Fiado",
+      "pct": 0.0387
+    },
+    {
+      "ano": 2022,
+      "forma": "Pix",
+      "pct": 0.229
+    },
+    {
+      "ano": 2022,
+      "forma": "Vale-alimentação",
+      "pct": 0.0772
+    },
+    {
+      "ano": 2023,
+      "forma": "Cartão crédito",
+      "pct": 0.3108
+    },
+    {
+      "ano": 2023,
+      "forma": "Cartão débito",
+      "pct": 0.1229
+    },
+    {
+      "ano": 2023,
+      "forma": "Dinheiro",
+      "pct": 0.1169
+    },
+    {
+      "ano": 2023,
+      "forma": "Fiado",
+      "pct": 0.0355
+    },
+    {
+      "ano": 2023,
+      "forma": "Pix",
+      "pct": 0.3274
+    },
+    {
+      "ano": 2023,
+      "forma": "Vale-alimentação",
+      "pct": 0.0865
+    },
+    {
+      "ano": 2024,
+      "forma": "Cartão crédito",
+      "pct": 0.3183
+    },
+    {
+      "ano": 2024,
+      "forma": "Cartão débito",
+      "pct": 0.1158
+    },
+    {
+      "ano": 2024,
+      "forma": "Dinheiro",
+      "pct": 0.1012
+    },
+    {
+      "ano": 2024,
+      "forma": "Fiado",
+      "pct": 0.032
+    },
+    {
+      "ano": 2024,
+      "forma": "Pix",
+      "pct": 0.3541
+    },
+    {
+      "ano": 2024,
+      "forma": "Vale-alimentação",
+      "pct": 0.0785
+    },
+    {
+      "ano": 2025,
+      "forma": "Cartão crédito",
+      "pct": 0.3191
+    },
+    {
+      "ano": 2025,
+      "forma": "Cartão débito",
+      "pct": 0.1096
+    },
+    {
+      "ano": 2025,
+      "forma": "Dinheiro",
+      "pct": 0.0915
+    },
+    {
+      "ano": 2025,
+      "forma": "Fiado",
+      "pct": 0.0321
+    },
+    {
+      "ano": 2025,
+      "forma": "Pix",
+      "pct": 0.3613
+    },
+    {
+      "ano": 2025,
+      "forma": "Vale-alimentação",
+      "pct": 0.0864
+    },
+    {
+      "ano": 2026,
+      "forma": "Cartão crédito",
+      "pct": 0.3118
+    },
+    {
+      "ano": 2026,
+      "forma": "Cartão débito",
+      "pct": 0.1111
+    },
+    {
+      "ano": 2026,
+      "forma": "Dinheiro",
+      "pct": 0.0819
+    },
+    {
+      "ano": 2026,
+      "forma": "Fiado",
+      "pct": 0.0287
+    },
+    {
+      "ano": 2026,
+      "forma": "Pix",
+      "pct": 0.3781
+    },
+    {
+      "ano": 2026,
+      "forma": "Vale-alimentação",
+      "pct": 0.0884
+    }
+  ],
+  "mix_categoria": [
+    {
+      "categoria": "Mercearia",
+      "receita": 8072301.04
+    },
+    {
+      "categoria": "Bebidas",
+      "receita": 3462146.75
+    },
+    {
+      "categoria": "Açougue",
+      "receita": 2879485.23
+    },
+    {
+      "categoria": "Frios e Laticínios",
+      "receita": 2175846.26
+    },
+    {
+      "categoria": "Hortifruti",
+      "receita": 1669447.14
+    },
+    {
+      "categoria": "Padaria",
+      "receita": 1486591.7
+    },
+    {
+      "categoria": "Higiene e Perfumaria",
+      "receita": 1486038.92
+    },
+    {
+      "categoria": "Limpeza",
+      "receita": 1320806.23
+    },
+    {
+      "categoria": "Congelados",
+      "receita": 775758.18
+    },
+    {
+      "categoria": "outras",
+      "receita": 1214430.61
+    }
+  ],
+  "resumo_cobertura": {
+    "data_inicio": "2011-01-02",
+    "data_fim": "2026-12-02",
+    "total_dias_periodo": 5814,
+    "dias_sem_venda": 73,
+    "pct_dias_sem_venda": 1.26
+  },
+  "numeros_gerais": {
+    "receita_total": 24542852.06,
+    "total_cupons": 835540,
+    "total_itens": 2415727,
+    "ticket_medio_geral": 29.37,
+    "produtos_distintos": 1867
+  }
+}

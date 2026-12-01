@@ -1,0 +1,155 @@
+﻿produto_id,produto,categoria,validade_dias
+23,Iogurte Danone Morango 170g,Frios e Laticínios,30
+24,Leite Desnatado Uht Parmalat 1L,Frios e Laticínios,120
+25,Leite Integral Uht Elege 1L,Frios e Laticínios,120
+27,Leite Integral Uht Piracanjuba 1L,Frios e Laticínios,120
+28,Leite Semidesnatado Uht Italac 1L,Frios e Laticínios,120
+29,Leite em Pó Ninho Integral 800g,Frios e Laticínios,365
+31,Margarina Qualy C/sal 250g,Frios e Laticínios,120
+32,Margarina Qualy com Sal 500g,Frios e Laticínios,120
+44,Alface Crespa,Hortifruti,3
+45,Cebolinha,Hortifruti,3
+112,Ovos Brancos Duzia Mantiqueira,Mercearia,25
+124,Pão de Forma Integral 500g Pullman,Padaria,10
+126,Acém,Açougue,
+127,Carne Moida,Açougue,
+128,Cupim,Açougue,
+130,Linguiça Toscana (#130),Açougue,9
+131,Picanha,Açougue,
+133,Mortadela Fatiada,Frios e Laticínios,6
+134,Abobrinha,Hortifruti,8
+135,Alho,Hortifruti,40
+136,Banana Prata,Hortifruti,5
+137,Batata,Hortifruti,20
+138,Beterraba,Hortifruti,15
+139,Cebola,Hortifruti,25
+141,Chuchu,Hortifruti,10
+142,Mamão Formosa,Hortifruti,5
+143,Manga Palmer,Hortifruti,7
+144,Melancia,Hortifruti,8
+145,Pepino,Hortifruti,8
+146,Bolo Caseiro Fatia,Padaria,2
+147,Pão Francês,Padaria,1
+148,Rosca Doce,Padaria,3
+151,Leite Integral Uht Parmalat 1L,Frios e Laticínios,120
+153,Repolho Verde,Hortifruti,4
+181,Iogurte Nestlé Bebida Láctea Morango 900,Frios e Laticínios,30
+183,Leite Desnatado Uht Piracanjuba 1L,Frios e Laticínios,120
+184,Leite Fermentado Yakult Pack 6X80G,Frios e Laticínios,30
+185,Leite Integral Uht Italac 1L,Frios e Laticínios,120
+187,Leite em Pó Ninho Integral 400g,Frios e Laticínios,365
+188,Leite em Pó Piracanjuba Int 400g,Frios e Laticínios,365
+189,Linguiça Calabresa 500g Sadia,Frios e Laticínios,40
+190,Margarina Delicia com Sal 250g,Frios e Laticínios,120
+191,Requeijão Catupiry Light 200g,Frios e Laticínios,60
+192,Requeijão Itambe Light 200g,Frios e Laticínios,60
+199,Morango Bandeja 250g,Hortifruti,4
+271,Bisteca Suína,Açougue,9
+273,Presunto Cozido Fatiado,Frios e Laticínios,6
+274,Queijo Mussarela Fatiado,Frios e Laticínios,6
+276,Mamão Papaya,Hortifruti,5
+279,Pão Doce,Padaria,2
+280,Salgado Assado,Padaria,1
+312,Leite Semidesnatado Uht Piracanjuba 1L,Frios e Laticínios,120
+313,Leite em Pó Itambe Integral 400g,Frios e Laticínios,365
+317,Salame Fatiado 100g Sadia,Frios e Laticínios,30
+376,Ovos Brancos Dúzia Granja São José,Mercearia,25
+391,Mandioca,Hortifruti,4
+392,Maçã Fuji,Hortifruti,15
+393,Uva Niágara,Hortifruti,5
+416,Leite Fermentado Chamyto Pack 6X80G,Frios e Laticínios,30
+417,Leite Semidesnatado Uht Parmalat 1L,Frios e Laticínios,120
+418,Manteiga President com Sal Pote 500g,Frios e Laticínios,90
+419,Massa para Pastel 500g Massa Leve,Frios e Laticínios,45
+420,Queijo Parmesao Ralado 50g Itambe,Frios e Laticínios,120
+430,Couve Manteiga,Hortifruti,3
+470,Pão de Forma Tradicional 500g Wickbold,Padaria,10
+472,Limão Tahiti,Hortifruti,12
+473,Maracujá,Hortifruti,
+474,Pera Williams,Hortifruti,12
+477,Salsicha Hot Dog 500g Sadia,Frios e Laticínios,40
+500,Iogurte Nestle Grego Tradicional 100g,Frios e Laticínios,30
+502,Requeijão Danúbio Cremoso 200g,Frios e Laticínios,60
+544,Torrada Bauducco Tradicional 160g,Padaria,180
+547,Batata Doce,Hortifruti,15
+572,Iogurte Nestle Natural 170g,Frios e Laticínios,30
+575,Queijo Minas Frescal 500g Polenghi,Frios e Laticínios,20
+637,Bolo de Chocolate Inteiro,Padaria,3
+640,Bebida Láctea Coco 900g Danone,Frios e Laticínios,
+658,Iogurte Integral Natural 900g Nestle,Frios e Laticínios,30
+659,Leite Semidesnatado Uht Itambe 1L,Frios e Laticínios,120
+660,Leite em Pó Italac Integral 400g,Frios e Laticínios,365
+661,Manteiga Piracanjuba com Sal 200g,Frios e Laticínios,90
+698,Maminha,Açougue,
+757,Linguiça Calabresa 500g Perdigao,Frios e Laticínios,40
+773,Ovos Brancos Bandeja 30un Mantiqueira,Mercearia,25
+777,Leite Desnatado Uht Ninho 1L,Frios e Laticínios,120
+788,Iogurte Danone Natural 170g,Frios e Laticínios,30
+790,Manteiga Aviacao S/ Sal 200g,Frios e Laticínios,90
+791,Margarina Doriana com Sal 500g,Frios e Laticínios,120
+792,Requeijao Pocos de Caldas Light 200g,Frios e Laticínios,60
+821,Queijo Parmesao Ralado 50g President,Frios e Laticínios,120
+844,Queijo Parmesao Ralado 50g Tirolez,Frios e Laticínios,120
+894,Leite em Pó Piracanjuba Integral 800g,Frios e Laticínios,365
+905,Torrada Visconti Tradicional 160g,Padaria,180
+925,Requeijao Danubio Light 200g,Frios e Laticínios,60
+978,Bolo Pullman Chocolate 250g,Padaria,60
+980,Leite em Pó Itambé Integral 800g,Frios e Laticínios,365
+1036,Bolo Pullman Laranja 250g,Padaria,60
+1050,Leite Semidesnatado Uht Jussara 1L,Frios e Laticínios,120
+1051,Requeijão Pocos de Caldas Cremoso 200g,Frios e Laticínios,60
+1073,Torrada Marilan Integral 160g,Padaria,180
+1074,Manteiga President com Sal 200g,Frios e Laticínios,90
+1075,Margarina Becel com Sal 500g,Frios e Laticínios,120
+1098,Leite Desnatado Uht Itambe 1L,Frios e Laticínios,120
+1149,Margarina Becel C/ Sal 1kg,Frios e Laticínios,120
+1170,Leite Desnatado Uht Jussara 1L,Frios e Laticínios,120
+1197,Torrada Visconti Integral 160g,Padaria,180
+1207,Requeijao Piracanjuba Cremoso 200g,Frios e Laticínios,60
+1262,Bolo Bauducco Laranja 250g,Padaria,60
+1265,Manteiga Piracanjuba S/sal 200g,Frios e Laticínios,90
+1273,Leite em Pó Italac Int 800g,Frios e Laticínios,365
+1325,Filé de Pto de Frango,Açougue,7
+1379,Manteiga Itambe com Sal 200g,Frios e Laticínios,90
+1398,Manteiga Aviacao com Sal 200g,Frios e Laticínios,90
+1428,Margarina Delicia com Sal 500g,Frios e Laticínios,120
+1429,Asa de Frango,Açougue,7
+1455,Leite Integral Uht Jussara 1L,Frios e Laticínios,120
+1465,Manteiga Itambe sem Sal 200g,Frios e Laticínios,90
+1477,Músculo,Açougue,
+1494,Leite Zero Lactose Uht Jussara 1L,Frios e Laticínios,120
+1497,Queijo Coalho Espeto 280g President,Frios e Laticínios,60
+1498,Leite Zero Lactose Uht Italac 1L,Frios e Laticínios,120
+1505,Leite Zero Lactose Uht Piracanjuba 1L,Frios e Laticínios,120
+1512,Patinho,Açougue,
+1514,Leite Zero Lactose Uht Elege 1L,Frios e Laticínios,120
+1566,Bolo Bauducco Chocolate 250g,Padaria,60
+1578,Brócolis,Hortifruti,3
+1586,Tomate (#1586),Hortifruti,6
+1605,Pão de Queijo,Padaria,1
+1623,Pernil Suíno,Açougue,9
+1651,Alcatra,Açougue,
+1688,Costela Bovina,Açougue,
+1689,Queijo Ricota 250g Polenghi,Frios e Laticínios,20
+1693,Contrafile,Açougue,
+1699,Frango Inteiro,Açougue,7
+1700,Queijo Prato Fatiad,Frios e Laticínios,6
+1724,Margarina Delicia com Sal 1kg,Frios e Laticínios,120
+1737,Margarina Qualy com Sal 1kg,Frios e Laticínios,120
+1747,Sonho,Padaria,1
+1756,Bisnaguinha 300g Pullman,Padaria,10
+1765,Torrada Bauducco Integral 160g,Padaria,180
+1771,Requeijão Piracanjuba Light 200g,Frios e Laticínios,60
+1780,Croissant,Padaria,2
+1785,Manteiga Aviacao C/sal Pote 500g,Frios e Laticínios,90
+1790,Pão de Forma Tradicional 500g Pullman,Padaria,10
+1798,Requeijão Catupiry Cremoso 200g,Frios e Laticínios,60
+1801,Costelinha Suína,Açougue,9
+1818,Linguiça Calabresa 500g Seara,Frios e Laticínios,40
+1839,Manteiga Itambe com Sal Pote 500g,Frios e Laticínios,90
+1841,Bolo Seven Boys Chocolate 250g,Padaria,60
+1848,Bacon em Cubos 250g Perdigao,Frios e Laticínios,40
+1850,Inhame,Hortifruti,15
+1859,Salsinha,Hortifruti,3
+1860,Requeijao Itambe Cremoso 200g,Frios e Laticínios,60
+1866,Pão de Forma Tradicional 500g Seven Boys,Padaria,10

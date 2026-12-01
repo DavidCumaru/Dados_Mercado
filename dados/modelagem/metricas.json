@@ -1,0 +1,1123 @@
+{
+  "periodos": {
+    "treino": "até 2024-12-31",
+    "validacao": "2025",
+    "teste": "01/01/2026 a 2026-11-29"
+  },
+  "arvores_xgb": {
+    "xgb_sem_oferta": 223,
+    "xgb_com_oferta": 246
+  },
+  "ordens_autorregressivo": {
+    "131": {
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tendencia": "ct"
+    },
+    "147": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "ct"
+    },
+    "65": {
+      "lags": [
+        1
+      ],
+      "tendencia": "ct"
+    },
+    "135": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "ct"
+    },
+    "127": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "ct"
+    },
+    "1": {
+      "lags": [
+        1
+      ],
+      "tendencia": "ct"
+    },
+    "1586": {
+      "lags": [
+        1
+      ],
+      "tendencia": "ct"
+    },
+    "130": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "c"
+    },
+    "62": {
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tendencia": "c"
+    },
+    "90": {
+      "lags": [
+        1
+      ],
+      "tendencia": "ct"
+    },
+    "1512": {
+      "lags": [
+        1,
+        2
+      ],
+      "tendencia": "ct"
+    },
+    "27": {
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tendencia": "c"
+    },
+    "162": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "ct"
+    },
+    "1651": {
+      "lags": [
+        1,
+        2
+      ],
+      "tendencia": "ct"
+    },
+    "125": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "ct"
+    },
+    "213": {
+      "lags": [
+        1
+      ],
+      "tendencia": "ct"
+    },
+    "126": {
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tendencia": "ct"
+    },
+    "1313": {
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tendencia": "c"
+    },
+    "152": {
+      "lags": [
+        1
+      ],
+      "tendencia": "ct"
+    },
+    "1605": {
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        52
+      ],
+      "tendencia": "ct"
+    }
+  },
+  "produtos_autorregressivo": [
+    131,
+    147,
+    65,
+    135,
+    127,
+    1,
+    1586,
+    130,
+    62,
+    90,
+    1512,
+    27,
+    162,
+    1651,
+    125,
+    213,
+    126,
+    1313,
+    152,
+    1605
+  ],
+  "validacao": {
+    "geral": {
+      "Semana anterior": {
+        "linhas": 66926,
+        "wape_pct": 60.58,
+        "mae": 1.819,
+        "rmse": 4.247,
+        "vies_pct": -1.34,
+        "mape_regulares_pct": 34.54
+      },
+      "Média das últimas 4 semanas": {
+        "linhas": 66926,
+        "wape_pct": 50.01,
+        "mae": 1.502,
+        "rmse": 3.439,
+        "vies_pct": -1.46,
+        "mape_regulares_pct": 27.67
+      },
+      "Mesma semana do ano anterior": {
+        "linhas": 66926,
+        "wape_pct": 59.57,
+        "mae": 1.789,
+        "rmse": 4.273,
+        "vies_pct": -1.58,
+        "mape_regulares_pct": 33.36
+      },
+      "TSB (Croston)": {
+        "linhas": 66947,
+        "wape_pct": 47.46,
+        "mae": 1.425,
+        "rmse": 3.254,
+        "vies_pct": -1.88,
+        "mape_regulares_pct": 26.39
+      },
+      "XGBoost sem oferta": {
+        "linhas": 66947,
+        "wape_pct": 44.74,
+        "mae": 1.343,
+        "rmse": 2.929,
+        "vies_pct": -3.08,
+        "mape_regulares_pct": 23.25
+      },
+      "XGBoost com oferta": {
+        "linhas": 66947,
+        "wape_pct": 44.51,
+        "mae": 1.337,
+        "rmse": 2.886,
+        "vies_pct": -3.23,
+        "mape_regulares_pct": 22.98
+      }
+    },
+    "top20": {
+      "Semana anterior": {
+        "linhas": 960,
+        "wape_pct": 26.97,
+        "mae": 8.813,
+        "rmse": 13.308,
+        "vies_pct": -1.24,
+        "mape_regulares_pct": 28.55
+      },
+      "Média das últimas 4 semanas": {
+        "linhas": 960,
+        "wape_pct": 21.47,
+        "mae": 7.016,
+        "rmse": 10.54,
+        "vies_pct": -0.61,
+        "mape_regulares_pct": 22.37
+      },
+      "Mesma semana do ano anterior": {
+        "linhas": 960,
+        "wape_pct": 25.92,
+        "mae": 8.47,
+        "rmse": 13.622,
+        "vies_pct": 3.82,
+        "mape_regulares_pct": 27.61
+      },
+      "TSB (Croston)": {
+        "linhas": 960,
+        "wape_pct": 20.38,
+        "mae": 6.661,
+        "rmse": 9.916,
+        "vies_pct": -0.69,
+        "mape_regulares_pct": 21.74
+      },
+      "Autorregressivo (AR)": {
+        "linhas": 960,
+        "wape_pct": 21.16,
+        "mae": 6.915,
+        "rmse": 11.229,
+        "vies_pct": -2.14,
+        "mape_regulares_pct": 20.24
+      },
+      "XGBoost sem oferta": {
+        "linhas": 960,
+        "wape_pct": 17.39,
+        "mae": 5.684,
+        "rmse": 8.631,
+        "vies_pct": -0.7,
+        "mape_regulares_pct": 18.84
+      },
+      "XGBoost com oferta": {
+        "linhas": 960,
+        "wape_pct": 17.2,
+        "mae": 5.622,
+        "rmse": 8.427,
+        "vies_pct": -1.29,
+        "mape_regulares_pct": 18.58
+      }
+    },
+    "por_classe": {
+      "Semana anterior": {
+        "Errática": {
+          "linhas": 192,
+          "wape_pct": 30.93,
+          "mae": 22.265,
+          "rmse": 40.09,
+          "vies_pct": -0.73,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 62003,
+          "wape_pct": 80.74,
+          "mae": 1.418,
+          "rmse": 2.552,
+          "vies_pct": -1.36,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 3147,
+          "wape_pct": 52.26,
+          "mae": 5.272,
+          "rmse": 8.983,
+          "vies_pct": -0.93,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1584,
+          "wape_pct": 27.85,
+          "mae": 8.174,
+          "rmse": 12.325,
+          "vies_pct": -1.74,
+          "mape_regulares_pct": 34.54
+        }
+      },
+      "Média das últimas 4 semanas": {
+        "Errática": {
+          "linhas": 192,
+          "wape_pct": 24.78,
+          "mae": 17.832,
+          "rmse": 34.434,
+          "vies_pct": -0.82,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 62003,
+          "wape_pct": 67.52,
+          "mae": 1.186,
+          "rmse": 2.021,
+          "vies_pct": -1.71,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 3147,
+          "wape_pct": 41.72,
+          "mae": 4.21,
+          "rmse": 7.212,
+          "vies_pct": -0.74,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1584,
+          "wape_pct": 22.15,
+          "mae": 6.5,
+          "rmse": 9.627,
+          "vies_pct": -1.56,
+          "mape_regulares_pct": 27.67
+        }
+      },
+      "Mesma semana do ano anterior": {
+        "Errática": {
+          "linhas": 192,
+          "wape_pct": 29.51,
+          "mae": 21.239,
+          "rmse": 41.721,
+          "vies_pct": -10.69,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 62003,
+          "wape_pct": 79.79,
+          "mae": 1.402,
+          "rmse": 2.536,
+          "vies_pct": -1.67,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 3147,
+          "wape_pct": 52.5,
+          "mae": 5.297,
+          "rmse": 9.727,
+          "vies_pct": 2.44,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1584,
+          "wape_pct": 25.95,
+          "mae": 7.614,
+          "rmse": 10.993,
+          "vies_pct": -1.42,
+          "mape_regulares_pct": 33.36
+        }
+      },
+      "TSB (Croston)": {
+        "Errática": {
+          "linhas": 192,
+          "wape_pct": 23.38,
+          "mae": 16.829,
+          "rmse": 32.83,
+          "vies_pct": -1.54,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 62024,
+          "wape_pct": 64.1,
+          "mae": 1.126,
+          "rmse": 1.896,
+          "vies_pct": -2.17,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 3147,
+          "wape_pct": 39.53,
+          "mae": 3.988,
+          "rmse": 6.843,
+          "vies_pct": -1.12,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1584,
+          "wape_pct": 21.02,
+          "mae": 6.167,
+          "rmse": 9.113,
+          "vies_pct": -1.82,
+          "mape_regulares_pct": 26.39
+        }
+      },
+      "XGBoost sem oferta": {
+        "Errática": {
+          "linhas": 192,
+          "wape_pct": 18.72,
+          "mae": 13.474,
+          "rmse": 27.694,
+          "vies_pct": -2.28,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 62024,
+          "wape_pct": 61.72,
+          "mae": 1.084,
+          "rmse": 1.802,
+          "vies_pct": -3.19,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 3147,
+          "wape_pct": 36.76,
+          "mae": 3.709,
+          "rmse": 6.44,
+          "vies_pct": -4.69,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1584,
+          "wape_pct": 18.13,
+          "mae": 5.321,
+          "rmse": 7.747,
+          "vies_pct": -1.94,
+          "mape_regulares_pct": 23.25
+        }
+      },
+      "XGBoost com oferta": {
+        "Errática": {
+          "linhas": 192,
+          "wape_pct": 18.23,
+          "mae": 13.123,
+          "rmse": 26.589,
+          "vies_pct": -1.55,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 62024,
+          "wape_pct": 61.55,
+          "mae": 1.081,
+          "rmse": 1.799,
+          "vies_pct": -3.3,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 3147,
+          "wape_pct": 36.39,
+          "mae": 3.672,
+          "rmse": 6.403,
+          "vies_pct": -4.7,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1584,
+          "wape_pct": 17.93,
+          "mae": 5.263,
+          "rmse": 7.624,
+          "vies_pct": -2.58,
+          "mape_regulares_pct": 22.98
+        }
+      }
+    },
+    "por_categoria": {
+      "Semana anterior": {
+        "Açougue": 40.48,
+        "Bazar": 71.78,
+        "Bebidas": 60.28,
+        "Congelados": 111.3,
+        "Frios e Laticínios": 47.18,
+        "Higiene e Perfumaria": 96.29,
+        "Hortifruti": 31.78,
+        "Limpeza": 77.32,
+        "Mercearia": 68.31,
+        "Não identificada": 78.47,
+        "Padaria": 26.03,
+        "Pet": 137.65,
+        "Tabacaria": 53.7
+      },
+      "Média das últimas 4 semanas": {
+        "Açougue": 31.58,
+        "Bazar": 58.96,
+        "Bebidas": 49.43,
+        "Congelados": 96.28,
+        "Frios e Laticínios": 38.62,
+        "Higiene e Perfumaria": 81.32,
+        "Hortifruti": 25.3,
+        "Limpeza": 65.17,
+        "Mercearia": 56.38,
+        "Não identificada": 66.02,
+        "Padaria": 22.25,
+        "Pet": 129.51,
+        "Tabacaria": 40.61
+      },
+      "Mesma semana do ano anterior": {
+        "Açougue": 39.02,
+        "Bazar": 58.34,
+        "Bebidas": 61.83,
+        "Congelados": 109.41,
+        "Frios e Laticínios": 47.73,
+        "Higiene e Perfumaria": 93.46,
+        "Hortifruti": 32.73,
+        "Limpeza": 76.99,
+        "Mercearia": 65.04,
+        "Não identificada": 85.88,
+        "Padaria": 26.85,
+        "Pet": 139.66,
+        "Tabacaria": 48.51
+      },
+      "TSB (Croston)": {
+        "Açougue": 30.37,
+        "Bazar": 55.86,
+        "Bebidas": 46.82,
+        "Congelados": 91.65,
+        "Frios e Laticínios": 36.68,
+        "Higiene e Perfumaria": 78.42,
+        "Hortifruti": 24.13,
+        "Limpeza": 61.67,
+        "Mercearia": 53.32,
+        "Não identificada": 63.19,
+        "Padaria": 21.08,
+        "Pet": 124.83,
+        "Tabacaria": 38.71
+      },
+      "XGBoost sem oferta": {
+        "Açougue": 27.31,
+        "Bazar": 49.47,
+        "Bebidas": 44.05,
+        "Congelados": 89.75,
+        "Frios e Laticínios": 34.43,
+        "Higiene e Perfumaria": 76.06,
+        "Hortifruti": 22.0,
+        "Limpeza": 58.73,
+        "Mercearia": 50.09,
+        "Não identificada": 62.36,
+        "Padaria": 20.05,
+        "Pet": 124.13,
+        "Tabacaria": 37.69
+      },
+      "XGBoost com oferta": {
+        "Açougue": 27.16,
+        "Bazar": 49.39,
+        "Bebidas": 43.74,
+        "Congelados": 89.35,
+        "Frios e Laticínios": 34.15,
+        "Higiene e Perfumaria": 76.13,
+        "Hortifruti": 21.65,
+        "Limpeza": 58.65,
+        "Mercearia": 49.86,
+        "Não identificada": 62.24,
+        "Padaria": 19.98,
+        "Pet": 123.98,
+        "Tabacaria": 37.83
+      }
+    },
+    "pereciveis": {
+      "Semana anterior": {
+        "linhas": 7250,
+        "wape_pct": 38.06,
+        "mae": 2.919,
+        "rmse": 5.658,
+        "vies_pct": -1.19,
+        "mape_regulares_pct": 30.3
+      },
+      "Média das últimas 4 semanas": {
+        "linhas": 7250,
+        "wape_pct": 30.93,
+        "mae": 2.372,
+        "rmse": 4.478,
+        "vies_pct": -1.27,
+        "mape_regulares_pct": 24.9
+      },
+      "Mesma semana do ano anterior": {
+        "linhas": 7250,
+        "wape_pct": 38.56,
+        "mae": 2.957,
+        "rmse": 5.39,
+        "vies_pct": -2.42,
+        "mape_regulares_pct": 31.75
+      },
+      "TSB (Croston)": {
+        "linhas": 7256,
+        "wape_pct": 29.44,
+        "mae": 2.256,
+        "rmse": 4.243,
+        "vies_pct": -1.71,
+        "mape_regulares_pct": 23.74
+      },
+      "XGBoost sem oferta": {
+        "linhas": 7256,
+        "wape_pct": 27.34,
+        "mae": 2.095,
+        "rmse": 3.801,
+        "vies_pct": -1.99,
+        "mape_regulares_pct": 21.68
+      },
+      "XGBoost com oferta": {
+        "linhas": 7256,
+        "wape_pct": 27.09,
+        "mae": 2.076,
+        "rmse": 3.742,
+        "vies_pct": -2.55,
+        "mape_regulares_pct": 21.3
+      }
+    }
+  },
+  "teste": {
+    "geral": {
+      "Semana anterior": {
+        "linhas": 58493,
+        "wape_pct": 60.04,
+        "mae": 1.864,
+        "rmse": 4.25,
+        "vies_pct": -2.04,
+        "mape_regulares_pct": 34.17
+      },
+      "Média das últimas 4 semanas": {
+        "linhas": 58493,
+        "wape_pct": 49.27,
+        "mae": 1.53,
+        "rmse": 3.32,
+        "vies_pct": 0.17,
+        "mape_regulares_pct": 27.96
+      },
+      "Mesma semana do ano anterior": {
+        "linhas": 58493,
+        "wape_pct": 59.1,
+        "mae": 1.835,
+        "rmse": 4.193,
+        "vies_pct": -4.24,
+        "mape_regulares_pct": 34.87
+      },
+      "TSB (Croston)": {
+        "linhas": 58500,
+        "wape_pct": 46.63,
+        "mae": 1.448,
+        "rmse": 3.093,
+        "vies_pct": 0.43,
+        "mape_regulares_pct": 26.73
+      },
+      "XGBoost sem oferta": {
+        "linhas": 58500,
+        "wape_pct": 44.74,
+        "mae": 1.389,
+        "rmse": 2.915,
+        "vies_pct": 0.7,
+        "mape_regulares_pct": 25.32
+      },
+      "XGBoost com oferta": {
+        "linhas": 58500,
+        "wape_pct": 44.44,
+        "mae": 1.38,
+        "rmse": 2.847,
+        "vies_pct": 0.49,
+        "mape_regulares_pct": 24.98
+      }
+    },
+    "top20": {
+      "Semana anterior": {
+        "linhas": 880,
+        "wape_pct": 25.35,
+        "mae": 8.577,
+        "rmse": 13.263,
+        "vies_pct": -2.44,
+        "mape_regulares_pct": 24.55
+      },
+      "Média das últimas 4 semanas": {
+        "linhas": 880,
+        "wape_pct": 20.09,
+        "mae": 6.797,
+        "rmse": 10.374,
+        "vies_pct": -0.67,
+        "mape_regulares_pct": 20.68
+      },
+      "Mesma semana do ano anterior": {
+        "linhas": 880,
+        "wape_pct": 25.54,
+        "mae": 8.643,
+        "rmse": 13.428,
+        "vies_pct": -7.04,
+        "mape_regulares_pct": 25.53
+      },
+      "TSB (Croston)": {
+        "linhas": 880,
+        "wape_pct": 18.93,
+        "mae": 6.406,
+        "rmse": 9.774,
+        "vies_pct": -0.96,
+        "mape_regulares_pct": 19.58
+      },
+      "Autorregressivo (AR)": {
+        "linhas": 880,
+        "wape_pct": 19.2,
+        "mae": 6.496,
+        "rmse": 10.718,
+        "vies_pct": -4.29,
+        "mape_regulares_pct": 18.23
+      },
+      "XGBoost sem oferta": {
+        "linhas": 880,
+        "wape_pct": 17.07,
+        "mae": 5.775,
+        "rmse": 9.092,
+        "vies_pct": -2.08,
+        "mape_regulares_pct": 17.58
+      },
+      "XGBoost com oferta": {
+        "linhas": 880,
+        "wape_pct": 16.57,
+        "mae": 5.608,
+        "rmse": 8.594,
+        "vies_pct": -1.96,
+        "mape_regulares_pct": 17.03
+      }
+    },
+    "por_classe": {
+      "Semana anterior": {
+        "Errática": {
+          "linhas": 154,
+          "wape_pct": 27.84,
+          "mae": 20.569,
+          "rmse": 42.649,
+          "vies_pct": -3.56,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 54162,
+          "wape_pct": 80.94,
+          "mae": 1.492,
+          "rmse": 2.64,
+          "vies_pct": -1.8,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 2725,
+          "wape_pct": 48.94,
+          "mae": 4.988,
+          "rmse": 8.427,
+          "vies_pct": -2.27,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1452,
+          "wape_pct": 26.88,
+          "mae": 7.888,
+          "rmse": 11.899,
+          "vies_pct": -2.05,
+          "mape_regulares_pct": 34.17
+        }
+      },
+      "Média das últimas 4 semanas": {
+        "Errática": {
+          "linhas": 154,
+          "wape_pct": 22.1,
+          "mae": 16.323,
+          "rmse": 33.035,
+          "vies_pct": -0.91,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 54162,
+          "wape_pct": 67.18,
+          "mae": 1.239,
+          "rmse": 2.051,
+          "vies_pct": 0.46,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 2725,
+          "wape_pct": 38.69,
+          "mae": 3.943,
+          "rmse": 6.557,
+          "vies_pct": -0.34,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1452,
+          "wape_pct": 21.46,
+          "mae": 6.296,
+          "rmse": 9.532,
+          "vies_pct": 0.11,
+          "mape_regulares_pct": 27.96
+        }
+      },
+      "Mesma semana do ano anterior": {
+        "Errática": {
+          "linhas": 154,
+          "wape_pct": 26.79,
+          "mae": 19.791,
+          "rmse": 40.453,
+          "vies_pct": -0.85,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 54162,
+          "wape_pct": 78.97,
+          "mae": 1.456,
+          "rmse": 2.563,
+          "vies_pct": -5.04,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 2725,
+          "wape_pct": 50.52,
+          "mae": 5.148,
+          "rmse": 8.99,
+          "vies_pct": -2.76,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1452,
+          "wape_pct": 26.74,
+          "mae": 7.848,
+          "rmse": 11.749,
+          "vies_pct": -4.22,
+          "mape_regulares_pct": 34.87
+        }
+      },
+      "TSB (Croston)": {
+        "Errática": {
+          "linhas": 154,
+          "wape_pct": 20.16,
+          "mae": 14.893,
+          "rmse": 30.078,
+          "vies_pct": 0.15,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 54169,
+          "wape_pct": 63.79,
+          "mae": 1.176,
+          "rmse": 1.924,
+          "vies_pct": 0.63,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 2725,
+          "wape_pct": 36.48,
+          "mae": 3.718,
+          "rmse": 6.195,
+          "vies_pct": 0.16,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1452,
+          "wape_pct": 20.11,
+          "mae": 5.9,
+          "rmse": 8.907,
+          "vies_pct": 0.22,
+          "mape_regulares_pct": 26.73
+        }
+      },
+      "XGBoost sem oferta": {
+        "Errática": {
+          "linhas": 154,
+          "wape_pct": 17.72,
+          "mae": 13.09,
+          "rmse": 27.67,
+          "vies_pct": 2.19,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 54169,
+          "wape_pct": 61.8,
+          "mae": 1.14,
+          "rmse": 1.844,
+          "vies_pct": 1.08,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 2725,
+          "wape_pct": 34.98,
+          "mae": 3.565,
+          "rmse": 5.977,
+          "vies_pct": -0.35,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1452,
+          "wape_pct": 18.31,
+          "mae": 5.373,
+          "rmse": 8.205,
+          "vies_pct": 0.12,
+          "mape_regulares_pct": 25.32
+        }
+      },
+      "XGBoost com oferta": {
+        "Errática": {
+          "linhas": 154,
+          "wape_pct": 16.86,
+          "mae": 12.457,
+          "rmse": 25.955,
+          "vies_pct": 2.09,
+          "mape_regulares_pct": null
+        },
+        "Intermitente": {
+          "linhas": 54169,
+          "wape_pct": 61.56,
+          "mae": 1.135,
+          "rmse": 1.838,
+          "vies_pct": 0.59,
+          "mape_regulares_pct": null
+        },
+        "Irregular": {
+          "linhas": 2725,
+          "wape_pct": 35.05,
+          "mae": 3.572,
+          "rmse": 6.033,
+          "vies_pct": -0.58,
+          "mape_regulares_pct": null
+        },
+        "Regular": {
+          "linhas": 1452,
+          "wape_pct": 17.8,
+          "mae": 5.224,
+          "rmse": 7.803,
+          "vies_pct": 0.51,
+          "mape_regulares_pct": 24.98
+        }
+      }
+    },
+    "por_categoria": {
+      "Semana anterior": {
+        "Açougue": 37.51,
+        "Bazar": 62.18,
+        "Bebidas": 59.38,
+        "Congelados": 114.39,
+        "Frios e Laticínios": 48.72,
+        "Higiene e Perfumaria": 89.65,
+        "Hortifruti": 32.23,
+        "Limpeza": 81.31,
+        "Mercearia": 67.92,
+        "Não identificada": 82.6,
+        "Padaria": 26.86,
+        "Pet": 144.15,
+        "Tabacaria": 48.81
+      },
+      "Média das últimas 4 semanas": {
+        "Açougue": 30.26,
+        "Bazar": 54.27,
+        "Bebidas": 47.92,
+        "Congelados": 97.52,
+        "Frios e Laticínios": 38.93,
+        "Higiene e Perfumaria": 78.44,
+        "Hortifruti": 25.7,
+        "Limpeza": 68.03,
+        "Mercearia": 55.74,
+        "Não identificada": 67.14,
+        "Padaria": 22.19,
+        "Pet": 131.34,
+        "Tabacaria": 39.19
+      },
+      "Mesma semana do ano anterior": {
+        "Açougue": 38.41,
+        "Bazar": 63.84,
+        "Bebidas": 59.3,
+        "Congelados": 114.81,
+        "Frios e Laticínios": 47.36,
+        "Higiene e Perfumaria": 89.99,
+        "Hortifruti": 32.09,
+        "Limpeza": 76.03,
+        "Mercearia": 66.22,
+        "Não identificada": 76.87,
+        "Padaria": 28.3,
+        "Pet": 136.92,
+        "Tabacaria": 49.92
+      },
+      "TSB (Croston)": {
+        "Açougue": 28.96,
+        "Bazar": 52.04,
+        "Bebidas": 45.19,
+        "Congelados": 94.76,
+        "Frios e Laticínios": 36.93,
+        "Higiene e Perfumaria": 74.71,
+        "Hortifruti": 24.49,
+        "Limpeza": 64.04,
+        "Mercearia": 52.6,
+        "Não identificada": 63.7,
+        "Padaria": 20.96,
+        "Pet": 125.37,
+        "Tabacaria": 36.32
+      },
+      "XGBoost sem oferta": {
+        "Açougue": 27.37,
+        "Bazar": 49.7,
+        "Bebidas": 43.74,
+        "Congelados": 93.39,
+        "Frios e Laticínios": 34.98,
+        "Higiene e Perfumaria": 72.83,
+        "Hortifruti": 22.67,
+        "Limpeza": 61.22,
+        "Mercearia": 50.29,
+        "Não identificada": 60.43,
+        "Padaria": 20.46,
+        "Pet": 125.9,
+        "Tabacaria": 35.23
+      },
+      "XGBoost com oferta": {
+        "Açougue": 27.35,
+        "Bazar": 49.87,
+        "Bebidas": 43.58,
+        "Congelados": 92.7,
+        "Frios e Laticínios": 34.57,
+        "Higiene e Perfumaria": 72.57,
+        "Hortifruti": 22.37,
+        "Limpeza": 60.88,
+        "Mercearia": 49.95,
+        "Não identificada": 59.97,
+        "Padaria": 20.05,
+        "Pet": 124.58,
+        "Tabacaria": 35.3
+      }
+    },
+    "pereciveis": {
+      "Semana anterior": {
+        "linhas": 6672,
+        "wape_pct": 38.72,
+        "mae": 3.012,
+        "rmse": 5.646,
+        "vies_pct": -1.92,
+        "mape_regulares_pct": 31.8
+      },
+      "Média das últimas 4 semanas": {
+        "linhas": 6672,
+        "wape_pct": 31.08,
+        "mae": 2.418,
+        "rmse": 4.514,
+        "vies_pct": 0.12,
+        "mape_regulares_pct": 26.45
+      },
+      "Mesma semana do ano anterior": {
+        "linhas": 6672,
+        "wape_pct": 38.47,
+        "mae": 2.992,
+        "rmse": 5.624,
+        "vies_pct": -5.5,
+        "mape_regulares_pct": 33.08
+      },
+      "TSB (Croston)": {
+        "linhas": 6673,
+        "wape_pct": 29.53,
+        "mae": 2.297,
+        "rmse": 4.246,
+        "vies_pct": 0.32,
+        "mape_regulares_pct": 25.44
+      },
+      "XGBoost sem oferta": {
+        "linhas": 6673,
+        "wape_pct": 27.91,
+        "mae": 2.171,
+        "rmse": 3.935,
+        "vies_pct": 0.79,
+        "mape_regulares_pct": 24.58
+      },
+      "XGBoost com oferta": {
+        "linhas": 6673,
+        "wape_pct": 27.58,
+        "mae": 2.145,
+        "rmse": 3.791,
+        "vies_pct": 0.75,
+        "mape_regulares_pct": 24.37
+      }
+    }
+  },
+  "modelo_escolhido": "XGBoost com oferta",
+  "criterio": "menor WAPE na validação (2025) entre os modelos que cobrem todos os produtos",
+  "proxima_semana": {
+    "inicio": "2026-11-30",
+    "produtos": 1251,
+    "modelo": "xgb_com_oferta"
+  }
+}

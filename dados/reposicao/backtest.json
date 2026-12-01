@@ -1,0 +1,419 @@
+{
+  "periodo": [
+    "2026-01-05",
+    "2026-11-29"
+  ],
+  "margem_dono": 1.2,
+  "experiencia": {
+    "geral": {
+      "atendimento_pct": 88.08,
+      "venda_perdida_rs": 281982.85,
+      "produto_dias_com_falta_pct": 3.25,
+      "perda_vencimento_rs": 29457.54,
+      "perda_pct_compras": 2.16,
+      "estoque_medio_rs": 33344.4,
+      "compras_rs": 1361222.91
+    },
+    "pereciveis": {
+      "atendimento_pct": 84.75,
+      "venda_perdida_rs": 104383.72,
+      "produto_dias_com_falta_pct": 12.8,
+      "perda_vencimento_rs": 29310.08,
+      "perda_pct_compras": 7.52,
+      "estoque_medio_rs": 2803.23,
+      "compras_rs": 390009.41
+    },
+    "nao_pereciveis": {
+      "atendimento_pct": 88.87,
+      "venda_perdida_rs": 177599.13,
+      "produto_dias_com_falta_pct": 2.55,
+      "perda_vencimento_rs": 147.46,
+      "perda_pct_compras": 0.02,
+      "estoque_medio_rs": 30541.17,
+      "compras_rs": 971213.5
+    },
+    "por_categoria": {
+      "Açougue": {
+        "atendimento_pct": 79.16,
+        "venda_perdida_rs": 62401.67,
+        "produto_dias_com_falta_pct": 15.81,
+        "perda_vencimento_rs": 4008.65,
+        "perda_pct_compras": 2.4,
+        "estoque_medio_rs": 1587.5,
+        "compras_rs": 167032.61
+      },
+      "Bazar": {
+        "atendimento_pct": 90.77,
+        "venda_perdida_rs": 2243.79,
+        "produto_dias_com_falta_pct": 1.85,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 509.33,
+        "compras_rs": 17697.99
+      },
+      "Bebidas": {
+        "atendimento_pct": 93.91,
+        "venda_perdida_rs": 19260.89,
+        "produto_dias_com_falta_pct": 1.52,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 7795.77,
+        "compras_rs": 201678.29
+      },
+      "Congelados": {
+        "atendimento_pct": 80.5,
+        "venda_perdida_rs": 13215.44,
+        "produto_dias_com_falta_pct": 1.96,
+        "perda_vencimento_rs": 80.07,
+        "perda_pct_compras": 0.2,
+        "estoque_medio_rs": 1865.52,
+        "compras_rs": 40866.64
+      },
+      "Frios e Laticínios": {
+        "atendimento_pct": 83.75,
+        "venda_perdida_rs": 31799.01,
+        "produto_dias_com_falta_pct": 6.34,
+        "perda_vencimento_rs": 1563.47,
+        "perda_pct_compras": 1.4,
+        "estoque_medio_rs": 1371.49,
+        "compras_rs": 111579.26
+      },
+      "Higiene e Perfumaria": {
+        "atendimento_pct": 85.04,
+        "venda_perdida_rs": 17132.66,
+        "produto_dias_com_falta_pct": 1.7,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 3129.25,
+        "compras_rs": 73842.54
+      },
+      "Hortifruti": {
+        "atendimento_pct": 83.53,
+        "venda_perdida_rs": 21384.78,
+        "produto_dias_com_falta_pct": 16.62,
+        "perda_vencimento_rs": 5410.86,
+        "perda_pct_compras": 5.74,
+        "estoque_medio_rs": 621.04,
+        "compras_rs": 94232.28
+      },
+      "Limpeza": {
+        "atendimento_pct": 87.03,
+        "venda_perdida_rs": 14643.88,
+        "produto_dias_com_falta_pct": 2.32,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 2231.79,
+        "compras_rs": 60620.37
+      },
+      "Mercearia": {
+        "atendimento_pct": 88.14,
+        "venda_perdida_rs": 81689.54,
+        "produto_dias_com_falta_pct": 2.96,
+        "perda_vencimento_rs": 16.09,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 11965.35,
+        "compras_rs": 455381.05
+      },
+      "Não identificada": {
+        "atendimento_pct": 84.5,
+        "venda_perdida_rs": 2575.39,
+        "produto_dias_com_falta_pct": 3.19,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 341.98,
+        "compras_rs": 10934.71
+      },
+      "Padaria": {
+        "atendimento_pct": 90.3,
+        "venda_perdida_rs": 11889.37,
+        "produto_dias_com_falta_pct": 8.94,
+        "perda_vencimento_rs": 18378.39,
+        "perda_pct_compras": 21.04,
+        "estoque_medio_rs": 91.38,
+        "compras_rs": 87336.61
+      },
+      "Pet": {
+        "atendimento_pct": 77.7,
+        "venda_perdida_rs": 2370.78,
+        "produto_dias_com_falta_pct": 1.3,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 411.85,
+        "compras_rs": 5846.66
+      },
+      "Tabacaria": {
+        "atendimento_pct": 96.69,
+        "venda_perdida_rs": 1375.65,
+        "produto_dias_com_falta_pct": 0.83,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 1422.16,
+        "compras_rs": 34173.9
+      }
+    }
+  },
+  "sistema": {
+    "geral": {
+      "atendimento_pct": 95.44,
+      "venda_perdida_rs": 106345.72,
+      "produto_dias_com_falta_pct": 1.32,
+      "perda_vencimento_rs": 26232.54,
+      "perda_pct_compras": 1.73,
+      "estoque_medio_rs": 48845.86,
+      "compras_rs": 1513794.75
+    },
+    "pereciveis": {
+      "atendimento_pct": 88.59,
+      "venda_perdida_rs": 61480.98,
+      "produto_dias_com_falta_pct": 9.85,
+      "perda_vencimento_rs": 26004.64,
+      "perda_pct_compras": 6.2,
+      "estoque_medio_rs": 2864.88,
+      "compras_rs": 419663.1
+    },
+    "nao_pereciveis": {
+      "atendimento_pct": 97.08,
+      "venda_perdida_rs": 44864.73,
+      "produto_dias_com_falta_pct": 0.7,
+      "perda_vencimento_rs": 227.9,
+      "perda_pct_compras": 0.02,
+      "estoque_medio_rs": 45980.98,
+      "compras_rs": 1094131.65
+    },
+    "por_categoria": {
+      "Açougue": {
+        "atendimento_pct": 89.56,
+        "venda_perdida_rs": 26935.28,
+        "produto_dias_com_falta_pct": 10.66,
+        "perda_vencimento_rs": 3139.84,
+        "perda_pct_compras": 1.63,
+        "estoque_medio_rs": 1459.87,
+        "compras_rs": 192716.7
+      },
+      "Bazar": {
+        "atendimento_pct": 97.95,
+        "venda_perdida_rs": 379.6,
+        "produto_dias_com_falta_pct": 0.34,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 741.12,
+        "compras_rs": 19280.78
+      },
+      "Bebidas": {
+        "atendimento_pct": 99.15,
+        "venda_perdida_rs": 2787.35,
+        "produto_dias_com_falta_pct": 0.26,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 10768.64,
+        "compras_rs": 218573.49
+      },
+      "Congelados": {
+        "atendimento_pct": 96.13,
+        "venda_perdida_rs": 2846.36,
+        "produto_dias_com_falta_pct": 0.48,
+        "perda_vencimento_rs": 153.64,
+        "perda_pct_compras": 0.31,
+        "estoque_medio_rs": 3225.01,
+        "compras_rs": 50287.06
+      },
+      "Frios e Laticínios": {
+        "atendimento_pct": 89.98,
+        "venda_perdida_rs": 19281.96,
+        "produto_dias_com_falta_pct": 3.76,
+        "perda_vencimento_rs": 2159.25,
+        "perda_pct_compras": 1.76,
+        "estoque_medio_rs": 1739.55,
+        "compras_rs": 122444.74
+      },
+      "Higiene e Perfumaria": {
+        "atendimento_pct": 96.03,
+        "venda_perdida_rs": 4956.52,
+        "produto_dias_com_falta_pct": 0.52,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 4931.03,
+        "compras_rs": 85001.19
+      },
+      "Hortifruti": {
+        "atendimento_pct": 85.11,
+        "venda_perdida_rs": 20323.3,
+        "produto_dias_com_falta_pct": 14.38,
+        "perda_vencimento_rs": 5139.76,
+        "perda_pct_compras": 5.39,
+        "estoque_medio_rs": 561.65,
+        "compras_rs": 95383.0
+      },
+      "Limpeza": {
+        "atendimento_pct": 97.69,
+        "venda_perdida_rs": 2873.75,
+        "produto_dias_com_falta_pct": 0.5,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 3738.6,
+        "compras_rs": 71447.5
+      },
+      "Mercearia": {
+        "atendimento_pct": 97.95,
+        "venda_perdida_rs": 14400.61,
+        "produto_dias_com_falta_pct": 0.61,
+        "perda_vencimento_rs": 112.65,
+        "perda_pct_compras": 0.02,
+        "estoque_medio_rs": 18516.29,
+        "compras_rs": 517159.95
+      },
+      "Não identificada": {
+        "atendimento_pct": 96.36,
+        "venda_perdida_rs": 621.86,
+        "produto_dias_com_falta_pct": 0.91,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 551.99,
+        "compras_rs": 12682.69
+      },
+      "Padaria": {
+        "atendimento_pct": 91.84,
+        "venda_perdida_rs": 10053.18,
+        "produto_dias_com_falta_pct": 7.74,
+        "perda_vencimento_rs": 15527.41,
+        "perda_pct_compras": 18.14,
+        "estoque_medio_rs": 109.86,
+        "compras_rs": 85617.62
+      },
+      "Pet": {
+        "atendimento_pct": 93.37,
+        "venda_perdida_rs": 798.34,
+        "produto_dias_com_falta_pct": 0.44,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 642.71,
+        "compras_rs": 7191.67
+      },
+      "Tabacaria": {
+        "atendimento_pct": 99.79,
+        "venda_perdida_rs": 87.62,
+        "produto_dias_com_falta_pct": 0.11,
+        "perda_vencimento_rs": 0.0,
+        "perda_pct_compras": 0.0,
+        "estoque_medio_rs": 1859.54,
+        "compras_rs": 36008.35
+      }
+    }
+  },
+  "sensibilidade": [
+    {
+      "politica": "Compra por experiência",
+      "parametro": "margem 1.0",
+      "atendimento_pct": 81.92,
+      "venda_perdida_rs": 422440.16,
+      "produto_dias_com_falta_pct": 4.56,
+      "perda_vencimento_rs": 18143.02,
+      "perda_pct_compras": 1.45,
+      "estoque_medio_rs": 26759.76,
+      "compras_rs": 1254748.33
+    },
+    {
+      "politica": "Compra por experiência",
+      "parametro": "margem 1.1",
+      "atendimento_pct": 85.18,
+      "venda_perdida_rs": 349123.64,
+      "produto_dias_com_falta_pct": 3.93,
+      "perda_vencimento_rs": 23566.08,
+      "perda_pct_compras": 1.8,
+      "estoque_medio_rs": 29531.67,
+      "compras_rs": 1309365.14
+    },
+    {
+      "politica": "Compra por experiência",
+      "parametro": "margem 1.2",
+      "atendimento_pct": 88.08,
+      "venda_perdida_rs": 281982.85,
+      "produto_dias_com_falta_pct": 3.25,
+      "perda_vencimento_rs": 29457.54,
+      "perda_pct_compras": 2.16,
+      "estoque_medio_rs": 33344.4,
+      "compras_rs": 1361222.91
+    },
+    {
+      "politica": "Compra por experiência",
+      "parametro": "margem 1.4",
+      "atendimento_pct": 91.25,
+      "venda_perdida_rs": 205955.96,
+      "produto_dias_com_falta_pct": 2.61,
+      "perda_vencimento_rs": 44073.78,
+      "perda_pct_compras": 3.09,
+      "estoque_medio_rs": 38083.55,
+      "compras_rs": 1424236.33
+    },
+    {
+      "politica": "Compra por experiência",
+      "parametro": "margem 1.6",
+      "atendimento_pct": 93.88,
+      "venda_perdida_rs": 142572.24,
+      "produto_dias_com_falta_pct": 1.96,
+      "perda_vencimento_rs": 62687.18,
+      "perda_pct_compras": 4.22,
+      "estoque_medio_rs": 44734.83,
+      "compras_rs": 1484699.58
+    },
+    {
+      "politica": "Compra pelo sistema",
+      "parametro": "nível 80%",
+      "atendimento_pct": 93.41,
+      "venda_perdida_rs": 141558.65,
+      "produto_dias_com_falta_pct": 1.85,
+      "perda_vencimento_rs": 36885.68,
+      "perda_pct_compras": 2.48,
+      "estoque_medio_rs": 37374.5,
+      "compras_rs": 1487253.88
+    },
+    {
+      "politica": "Compra pelo sistema",
+      "parametro": "nível 90%",
+      "atendimento_pct": 96.05,
+      "venda_perdida_rs": 81949.75,
+      "produto_dias_com_falta_pct": 1.17,
+      "perda_vencimento_rs": 50524.6,
+      "perda_pct_compras": 3.26,
+      "estoque_medio_rs": 44683.2,
+      "compras_rs": 1549634.09
+    },
+    {
+      "politica": "Compra pelo sistema",
+      "parametro": "nível padrão",
+      "atendimento_pct": 95.44,
+      "venda_perdida_rs": 106345.72,
+      "produto_dias_com_falta_pct": 1.32,
+      "perda_vencimento_rs": 26232.54,
+      "perda_pct_compras": 1.73,
+      "estoque_medio_rs": 48845.86,
+      "compras_rs": 1513794.75
+    },
+    {
+      "politica": "Compra pelo sistema",
+      "parametro": "nível 98%",
+      "atendimento_pct": 98.22,
+      "venda_perdida_rs": 32986.97,
+      "produto_dias_com_falta_pct": 0.54,
+      "perda_vencimento_rs": 78554.66,
+      "perda_pct_compras": 4.83,
+      "estoque_medio_rs": 58252.69,
+      "compras_rs": 1624719.15
+    }
+  ],
+  "sugestao": {
+    "semana": "2026-11-30",
+    "dia": "2026-12-03",
+    "vendas_ate": "2026-12-02",
+    "fonte_estoque": "acompanhado pelos pedidos em 438 produtos; estimado pelas vendas nos demais; vendas até 02/12/2026",
+    "acompanhados": 438,
+    "parou_de_vender": 2,
+    "alertas": {
+      "Estoque suficiente": 607,
+      "Repor": 403,
+      "Repor com urgência": 232,
+      "Risco de vencer": 9
+    },
+    "compra_total_rs": 37062.34
+  }
+}
